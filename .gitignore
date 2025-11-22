@@ -1,0 +1,16 @@
+logs
+target
+/.bsp
+/.idea
+/.idea_modules
+/.classpath
+/.project
+/.settings
+/RUNNING_PID
+
+# Metals(VSCode)
+.metals/
+.bloop/
+.ammonite/
+.g8/
+metals.sbt
